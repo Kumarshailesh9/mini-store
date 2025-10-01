@@ -1,36 +1,108 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 Mini E-Commerce App (Next.js + Fakestore API)
 
-## Getting Started
+This is a mini e-commerce application built with Next.js, TypeScript, Tailwind CSS, and Redux Toolkit.
+It uses the Fakestore API
+ for product data and implements features like product listing, filtering, search, cart management, and wishlist functionality.
 
-First, run the development server:
+ ---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+ ## 🚀 Features
+ ### 📦 Product Collection Page (/products)
+
+- Fetch and display products from https://fakestoreapi.com/products.
+
+- Show product details: image, title, price, category, description, and rating.
+
+- Search bar to filter products by name.
+
+- Category filter using /products/categories.
+
+### 🛍 Product Page (/products/[id])
+
+- Dynamic product details page.
+
+- Show title, description, image, price, category, and rating.
+
+Buttons:
+
+- Add to Cart 🛒
+
+- Buy Now ⚡
+
+- Wishlist ❤️
+
+### 🛒 Cart Page (/cart)
+
+- Display all added products with title, image, price, and quantity.
+
+- Show total price at the bottom.
+
+- Remove products from cart. 
+
+---
+
+### 🛠️ Tech Stack
+
+- Frontend Framework: Next.js (Latest)
+
+- Language: TypeScript
+
+- Styling: Tailwind CSS
+
+- State Management: Redux Toolkit
+
+- API Integration: Fakestore API
+
+---
+
+### 📂 Project Structure
+
+ - mini-ecommerce/
+ - │── app/                     # Next.js App Router
+ - │   ├── products/            # Product listing & product details pages
+ - │   ├── cart/                # Cart page
+ - │   └── layout.tsx           # Layout wrapper
+ - │
+ - │── components/              # Reusable UI components
+ - │── redux/                   # Redux Toolkit slices & store
+ - │── styles/                  # Global styles (Tailwind)
+ - │── utils/                   # Helper functions (API fetch, etc.)
+ - │
+ - │── package.json
+ - │── tsconfig.json
+ - │── tailwind.config.js
+ - │── README.md
+
+ ---
+
+ ### ⚙️ Installation & Setup
+
+Clone the repository
+```
+git clone https://github.com/Kumarshailesh9/mini-store.git
+cd mini-store
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Install dependencies
+```
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Run the development server
+```
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Open http://localhost:3000
+ in your browser 🚀
+---
 
-## Learn More
+ ### 🎯 Future Enhancements
 
-To learn more about Next.js, take a look at the following resources:
+- User authentication (Login/Signup).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Persist cart & wishlist in localStorage or DB.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Checkout flow with payment gateway integration.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Responsive UI improvements.

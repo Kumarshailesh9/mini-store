@@ -1,14 +1,13 @@
-"use client"
+"use client";
 
 import { CartItems } from "@/interfaces";
 import CartItemCard from "../components/CartItemCard";
 import CartSummary from "../components/totalPrice";
-import { useAppSelector } from "../redux/store"
+import { useAppSelector } from "../redux/store";
 
-const page = () => {
-    const cartItems = useAppSelector(
-        ((state) => state.cart.cartItems)
-    );
+export default function Page() {
+  const cartItems = useAppSelector((state) => state.cart.cartItems);
+
   return (
     <div className="p-5">
       <div className="mb-5">
@@ -16,14 +15,12 @@ const page = () => {
         <p className="text-sm">Review and manage your cart items</p>
       </div>
 
-      {cartItems.length === 0? (
+      {cartItems.length === 0 ? (
         <div className="text-center py-10 text-gray-500 border rounded">
           <p className="text-lg font-semibold">🛒 Your cart is empty</p>
           <p className="text-sm">Add items to see them here</p>
         </div>
-      ): (
-        
-        
+      ) : (
         <div className="flex flex-col md:flex-row gap-4">
           <div className="flex-1 border p-2 rounded-2xl border-gray-300">
             <p className="mb-2 font-semibold">Cart Items</p>
@@ -37,7 +34,5 @@ const page = () => {
         </div>
       )}
     </div>
-  )
+  );
 }
-
-export default page

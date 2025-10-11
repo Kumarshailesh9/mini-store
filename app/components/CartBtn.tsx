@@ -1,7 +1,7 @@
 "use client"
 import { ShoppingCart } from 'lucide-react';
 import { useAppSelector } from '../redux/store';
-import { totalCartitemSelector, totalPriceSelector } from '../redux/cartSlice';
+import { totalCartitemSelector } from '../redux/cartSlice';
 
 const CartBtn = () => {
     const totalItems = useAppSelector(totalCartitemSelector)

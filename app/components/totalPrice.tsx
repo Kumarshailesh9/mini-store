@@ -1,4 +1,4 @@
-import { CartItems, Product } from "@/interfaces";
+import { CartItems } from "@/interfaces";
 import { useAppSelector } from "../redux/store"
 
 const CartSummary = () => {
